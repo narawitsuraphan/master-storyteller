@@ -131,7 +131,6 @@ This skill was developed with AI assistance from **[Claude](https://claude.ai)**
 
 ## คำขอบคุณ
 
-Skill นี้พัฒนาด้วยความช่วยเหลือจาก AI **[Claude](https://claude.ai)** โดย **Anthropic** — การให้เครดิตทำอย่างโปร่งใสผ่านส่วนนี้ แทนการ commit ในชื่อบัญชี AI
 
 - การออกแบบโครงสร้าง skill และเอกสาร: ผู้พัฒนาเขียนเอง โดยให้ AI ช่วย
 - ความช่วยเหลือในการพัฒนา: Claude (Anthropic)
