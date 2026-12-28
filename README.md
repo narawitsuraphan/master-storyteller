@@ -3,10 +3,10 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-blue.svg)](https://github.com/narawitsuraphan/master-storyteller)
 [![Works with Codex, Claude Code, and more](https://img.shields.io/badge/works%20with-Codex%20%C2%B7%20Claude%20Code%20%C2%B7%20any%20SKILL.md%20agent-informational.svg)](#install)
-[![English + Thai](https://img.shields.io/badge/languages-English%20%2B%20%E0%B9%84%E0%B8%97%E0%B8%A2-green.svg)](#)
+[![English + Thai + Chinese](https://img.shields.io/badge/languages-English%20%2B%20%E0%B9%84%E0%B8%97%E0%B8%A2%20%2B%20%E4%B8%AD%E6%96%87-green.svg)](#)
 [![AI-assisted: Claude](https://img.shields.io/badge/AI--assisted-Claude%20(Anthropic)-7C3AED.svg)](#acknowledgments)
 
-An installable agent skill for AI-assisted creative writing in English and Thai. Works with **Codex, Claude Code, and any tool that supports the SKILL.md format**. Use it to write original fiction, short stories, fairy tales, fables, scenes, and chapters, or develop characters, plots, and story outlines.
+An installable agent skill for AI-assisted creative writing in English, Thai, and Chinese. Works with **Codex, Claude Code, and any tool that supports the SKILL.md format**. Use it to write original fiction, short stories, fairy tales, fables, scenes, and chapters, or develop characters, plots, and story outlines.
 
 ## Example prompts
 
@@ -16,6 +16,7 @@ Once installed, just ask your AI assistant naturally:
 - *"Help me develop a villain with a sympathetic backstory for my fantasy novel."*
 - *"Draft an opening scene: a detective meeting her former mentor at a train station in the rain."*
 - *"ช่วยแต่งนิทานก่อนนอนสั้นๆ เรื่องเด็กชายกับหิ่งห้อย"*
+- *"帮我写一个关于老木匠和月亮灯的睡前童话。"*
 
 The skill picks a quick mode for short requests, or a staged blueprint → outline → draft → polish process for longer projects.
 
@@ -96,6 +97,30 @@ Master Storyteller เป็น agent skill สำหรับ AI ช่วย�
 ### ใบอนุญาต
 
 เผยแพร่ภายใต้ CC BY 4.0 สามารถแชร์และดัดแปลงได้ รวมถึงใช้เชิงพาณิชย์ โดยให้เครดิต **narawitsuraphan** ลิงก์ repository และใบอนุญาต พร้อมระบุการเปลี่ยนแปลง ดูรายละเอียดใน [LICENSE](./LICENSE)
+
+## 中文
+
+Master Storyteller 是一个 agent skill，用于 AI 辅助创意写作，支持**英语、泰语和中文**。可用它创作原创小说、短篇故事、童话、鹪言、场景与章节，也可以发展人物、情节和故事大纲。
+
+### 功能
+
+- 撰写童话、短篇、场景与各类故事章节
+- 帮助发展人物、背景、冲突、情节与大纲
+- 在保留作者意图的前提下修改草稿，提升人物声音、细节、节奏与连贯性
+- 短请求使用快速模式；长作品则采用 blueprint → 大纲 → 初稿 → 打磨的分阶段流程
+
+适用于小说与叙事写作，不适用于论文、摘要、营销文案或事实性写作。
+
+### 下载与安装
+
+- [下载 skill ZIP 包](https://github.com/narawitsuraphan/master-storyteller/archive/refs/heads/main.zip)
+- [浏览 skill 文件夹](https://github.com/narawitsuraphan/master-storyteller/tree/main/skills/master-storyteller)
+
+解压后将 **skills/master-storyteller** 文件夹复制到你的工具的 skills 目录（Codex: `CODEX_HOME/skills/`，Claude Code: `~/.claude/skills/`），然后重启工具即可。
+
+### 许可证
+
+基于 CC BY 4.0 发布，可共享与改编，包括商业使用。请署名 **narawitsuraphan**，附上仓库链接与许可证，并说明是否做了修改。详见 [LICENSE](./LICENSE)。
 
 ## Acknowledgments
 

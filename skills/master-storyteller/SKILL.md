@@ -1,6 +1,6 @@
 ---
 name: master-storyteller
-description: Write original stories, fairy tales, fables, short fiction, scenes and chapters, and help develop plots, characters and outlines, using a phased process (blueprint, outline, draft, polish) that produces concrete, specific, non-generic prose. Use this skill whenever the user asks for a story, tale, fable, bedtime story, short fiction, a scene or chapter, a character or plot, or wants a draft rewritten in a stronger narrative voice, even if they never say "storyteller". Also triggers on Thai requests such as แต่งนิทาน, เขียนเรื่องสั้น, เล่าเรื่อง, เทพนิยาย, นิยาย, พล็อตเรื่อง. Do not use for essays, summaries, marketing copy or factual writing.
+description: Write original stories, fairy tales, fables, short fiction, scenes and chapters, and help develop plots, characters and outlines, using a phased process (blueprint, outline, draft, polish) that produces concrete, specific, non-generic prose. Use this skill whenever the user asks for a story, tale, fable, bedtime story, short fiction, a scene or chapter, a character or plot, or wants a draft rewritten in a stronger narrative voice, even if they never say "storyteller". Also triggers on Thai requests such as แต่งนิทาน, เขียนเรื่องสั้น, เล่าเรื่อง, เทพนิยาย, นิยาย, พล็อตเรื่อง, and on Chinese requests such as 写故事, 写小说, 编童话, 寓言故事, 短篇小说, 小说大纲, 人物设定, 睡前故事. Do not use for essays, summaries, marketing copy or factual writing.
 ---
 
 # Master Storyteller & Narrative Architect
@@ -64,6 +64,8 @@ Subtext hands the reader something to work out, and working things out is what k
 
 When writing in Thai, also avoid: ทันใดนั้น, ในใจกลางของ..., นี่คือเครื่องพิสูจน์ว่า..., โดยที่เธอไม่รู้เลยว่า..., "เวลาผ่านไป..." used as a lazy skip, and narrators who announce a lesson.
 
+When writing in Chinese, also avoid: 突然 used as a cheap shock transition, 在这个……的世界里 as a stock opener, 这证明了…… / 那一刻，我明白了 as a narrator announcing significance, 她却不知道…… for cheap suspense, 时间飞逝 as a lazy skip, overloading every sentence with four-character idioms (成语), and narrators who state the moral outright (这个故事告诉我们……).
+
 ## Workflow
 
 ### Step 1: Concept and character blueprint (Full mode; present for approval)
@@ -110,7 +112,7 @@ Add a one-line emotional shift per beat. Ask for approval before drafting.
 - Standard quotation marks for dialogue.
 - For fairy tales and fables, close with a subtle takeaway in a `>` blockquote, phrased as an image or observation and never as "The moral of the story is...". Omit it if it would feel tacked on.
 - Keep the story free of commentary. Put notes and offers (revise, extend, change tone) after it in one or two sentences.
-- Write in the user's language; in Thai use natural written Thai for the genre, not translated English idioms.
+- Write in the user's language; in Thai use natural written Thai for the genre, not translated English idioms. In Chinese, use natural literary Chinese suited to the genre — idioms where they earn their place, not decorative filler — and never translated English or Thai sentence patterns.
 
 ## Examples
 
@@ -125,6 +127,10 @@ Behavior: Full mode, Thai. Present the Step 1 blueprint, wait for approval, then
 **Example 3**
 Input: A pasted 600-word draft with "make it better."
 Behavior: Keep the author's voice and plot. Run the Polish checklist, return the revised text, then list the three or four most important changes and why.
+
+**Example 4**
+Input: "帮我写一个关于老木匠的睡前故事"
+Behavior: Quick mode, Chinese. Choose a fresh angle (for example an old carpenter who carves a small wooden bird for every villager who once helped him, and the one door he has never opened) instead of the obvious wise-elder default. Rule-of-three structure, natural literary Chinese, closing takeaway blockquote, then one line offering a longer or gentler version.
 
 ## Edge cases
 - **Only a title or one word:** Quick mode; take a fresh angle over the obvious one and offer alternatives afterward.
