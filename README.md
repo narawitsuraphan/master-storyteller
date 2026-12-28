@@ -75,3 +75,11 @@ Master Storyteller เป็น Codex skill สำหรับ AI ช่วย�
 ### ใบอนุญาต
 
 เผยแพร่ภายใต้ CC BY 4.0 สามารถแชร์และดัดแปลงได้ รวมถึงใช้เชิงพาณิชย์ โดยให้เครดิต **narawitsuraphan** ลิงก์ repository และใบอนุญาต พร้อมระบุการเปลี่ยนแปลง ดูรายละเอียดใน [LICENSE](./LICENSE)
+
+## Acknowledgments
+
+This skill was developed with AI assistance from **Claude** (Anthropic). Contributions are credited transparently here rather than through commits under an AI identity.
+
+## คำขอบคุณ
+
+Skill นี้พัฒนาด้วยความช่วยเหลือจาก AI **Claude** (Anthropic) การให้เครดิตทำอย่างโปร่งใสผ่านส่วนนี้ แทนการ commit ในชื่อบัญชี AI
