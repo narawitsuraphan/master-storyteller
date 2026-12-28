@@ -39,6 +39,17 @@ It is designed for fiction and narrative writing. It is not intended for essays,
 
 This is a downloadable agent skill for narrative writing, not a standalone story-generator app.
 
+## Part of the Master Storyteller series
+
+- **Master Storyteller** (this repo) — story writing
+- [Master Character Designer](https://github.com/narawitsuraphan/master-character-designer) — character design
+- [Master Worldbuilder](https://github.com/narawitsuraphan/master-worldbuilder) — world building
+- [Master Plot Doctor](https://github.com/narawitsuraphan/master-plot-doctor) — plot diagnosis and repair
+- [Master Poetry Craft](https://github.com/narawitsuraphan/master-poetry-craft) — poetry in three languages
+- [Master Dialogue Polisher](https://github.com/narawitsuraphan/master-dialogue-polisher) — dialogue repair
+
+All six skills work with Codex, Claude Code, and any SKILL.md-compatible agent, in English, Thai, and Chinese.
+
 ## Related skill
 
 For Git and GitHub workflows, pull requests, releases, and roleplay repositories, see [Git & RP Workflow](https://github.com/narawitsuraphan/git-rp-workflow-skill).
