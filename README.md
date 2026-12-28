@@ -1,6 +1,24 @@
 # Master Storyteller: AI Story Writing Skill for Codex
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
+[![Codex Skill](https://img.shields.io/badge/Codex-Skill-blue.svg)](https://github.com/narawitsuraphan/master-storyteller)
+[![English + Thai](https://img.shields.io/badge/languages-English%20%2B%20%E0%B9%84%E0%B8%97%E0%B8%A2-green.svg)](#)
+[![AI-assisted: Claude](https://img.shields.io/badge/AI--assisted-Claude%20(Anthropic)-7C3AED.svg)](#acknowledgments)
+
 An installable Codex skill for AI-assisted creative writing in English and Thai. Use it to write original fiction, short stories, fairy tales, fables, scenes, and chapters, or develop characters, plots, and story outlines.
+
+> 🤖 **Built with AI assistance:** this skill was developed with help from **Claude** (Anthropic). See [Acknowledgments](#acknowledgments).
+
+## Example prompts
+
+Once installed, just ask Codex naturally:
+
+- *"Write a 500-word Thai fairy tale about a clever cat and a moon festival."*
+- *"Help me develop a villain with a sympathetic backstory for my fantasy novel."*
+- *"Draft an opening scene: a detective meeting her former mentor at a train station in the rain."*
+- *"ช่วยแต่งนิทานก่อนนอนสั้นๆ เรื่องเด็กชายกับหิ่งห้อย"*
+
+The skill picks a quick mode for short requests, or a staged blueprint → outline → draft → polish process for longer projects.
 
 ## Download
 
@@ -78,8 +96,14 @@ Master Storyteller เป็น Codex skill สำหรับ AI ช่วย�
 
 ## Acknowledgments
 
-This skill was developed with AI assistance from **Claude** (Anthropic). Contributions are credited transparently here rather than through commits under an AI identity.
+This skill was developed with AI assistance from **[Claude](https://claude.ai)** by **Anthropic** — credited transparently here rather than through commits under an AI identity.
+
+- Skill design, structure, and documentation: human-authored, AI-assisted
+- Development assistance: Claude (Anthropic)
 
 ## คำขอบคุณ
 
-Skill นี้พัฒนาด้วยความช่วยเหลือจาก AI **Claude** (Anthropic) การให้เครดิตทำอย่างโปร่งใสผ่านส่วนนี้ แทนการ commit ในชื่อบัญชี AI
+Skill นี้พัฒนาด้วยความช่วยเหลือจาก AI **[Claude](https://claude.ai)** โดย **Anthropic** — การให้เครดิตทำอย่างโปร่งใสผ่านส่วนนี้ แทนการ commit ในชื่อบัญชี AI
+
+- การออกแบบโครงสร้าง skill และเอกสาร: ผู้พัฒนาเขียนเอง โดยให้ AI ช่วย
+- ความช่วยเหลือในการพัฒนา: Claude (Anthropic)
