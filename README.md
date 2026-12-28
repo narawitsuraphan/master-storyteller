@@ -7,8 +7,6 @@
 
 An installable Codex skill for AI-assisted creative writing in English and Thai. Use it to write original fiction, short stories, fairy tales, fables, scenes, and chapters, or develop characters, plots, and story outlines.
 
-> 🤖 **Built with AI assistance:** this skill was developed with help from **Claude** (Anthropic). See [Acknowledgments](#acknowledgments).
-
 ## Example prompts
 
 Once installed, just ask Codex naturally:
