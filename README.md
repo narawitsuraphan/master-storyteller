@@ -124,8 +124,6 @@ Master Storyteller 是一个 agent skill，用于 AI 辅助创意写作，支持
 
 ## Acknowledgments
 
-This skill was developed with AI assistance from **[Claude](https://claude.ai)** by **Anthropic** — credited transparently here rather than through commits under an AI identity.
-
 - Skill design, structure, and documentation: human-authored, AI-assisted
 - Development assistance: Claude (Anthropic)
 
